@@ -1,3 +1,7 @@
+
+.idea/
+*.iml
+
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
@@ -27,5 +31,10 @@ bin/
 .vscode/
 
 ### Mac OS ###
-.DS_Store.idea/
+
+.DS_Store
+.idea/
 *.iml
+
+### Mac OS ###
+.DS_Store
